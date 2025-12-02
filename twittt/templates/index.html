@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Fake Account Detection</h1>
+<form method="POST" action="{{ url_for('predict') }}">
+    <div class="form-group">
+        <label for="AbuseReports">Abuse Reports:</label>
+        <input type="number" step="any" id="AbuseReports" name="AbuseReports" required>
+    </div>
+    <div class="form-group">
+        <label for="RejectedFriendRequests">Rejected Friend Requests:</label>
+        <input type="number" step="any" id="RejectedFriendRequests" name="RejectedFriendRequests" required>
+    </div>
+    <div class="form-group">
+        <label for="UnacceptedFriendRequests">Unaccepted Friend Requests:</label>
+        <input type="number" step="any" id="UnacceptedFriendRequests" name="UnacceptedFriendRequests" required>
+    </div>
+    <div class="form-group">
+        <label for="Friends">Friends:</label>
+        <input type="number" step="any" id="Friends" name="Friends" required>
+    </div>
+    <div class="form-group">
+        <label for="Followers">Followers:</label>
+        <input type="number" step="any" id="Followers" name="Followers" required>
+    </div>
+    <div class="form-group">
+        <label for="LikesToUnknown">Likes To Unknown:</label>
+        <input type="number" step="any" id="LikesToUnknown" name="LikesToUnknown" required>
+    </div>
+    <div class="form-group">
+        <label for="CommentsPerDay">Comments Per Day:</label>
+        <input type="number" step="any" id="CommentsPerDay" name="CommentsPerDay" required>
+    </div>
+    <button type="submit">Check Account</button>
+</form>
+{% endblock %}
